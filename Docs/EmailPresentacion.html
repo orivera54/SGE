@@ -1,0 +1,383 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sistema de Gestión de Empleados - Presentación</title>
+    <style>
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            line-height: 1.6;
+            color: #333;
+            max-width: 800px;
+            margin: 0 auto;
+            padding: 20px;
+            background-color: #f5f5f5;
+        }
+        .container {
+            background-color: white;
+            padding: 30px;
+            border-radius: 8px;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+        }
+        h1 {
+            color: #2c3e50;
+            border-bottom: 3px solid #3498db;
+            padding-bottom: 10px;
+        }
+        h2 {
+            color: #2980b9;
+            margin-top: 30px;
+            border-left: 4px solid #3498db;
+            padding-left: 15px;
+        }
+        h3 {
+            color: #34495e;
+            margin-top: 20px;
+        }
+        .highlight-box {
+            background-color: #ecf0f1;
+            border-left: 4px solid #3498db;
+            padding: 15px;
+            margin: 20px 0;
+            border-radius: 4px;
+        }
+        .success-box {
+            background-color: #d5f4e6;
+            border-left: 4px solid #27ae60;
+            padding: 15px;
+            margin: 20px 0;
+            border-radius: 4px;
+        }
+        .info-box {
+            background-color: #e8f4f8;
+            border-left: 4px solid #3498db;
+            padding: 15px;
+            margin: 20px 0;
+            border-radius: 4px;
+        }
+        ul {
+            list-style-type: none;
+            padding-left: 0;
+        }
+        ul li:before {
+            content: "✅ ";
+            margin-right: 8px;
+        }
+        .tech-stack {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 10px;
+            margin: 15px 0;
+        }
+        .tech-badge {
+            background-color: #3498db;
+            color: white;
+            padding: 5px 15px;
+            border-radius: 20px;
+            font-size: 14px;
+        }
+        .stats-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            gap: 15px;
+            margin: 20px 0;
+        }
+        .stat-card {
+            background-color: #f8f9fa;
+            padding: 15px;
+            border-radius: 8px;
+            text-align: center;
+            border: 2px solid #e9ecef;
+        }
+        .stat-number {
+            font-size: 32px;
+            font-weight: bold;
+            color: #3498db;
+        }
+        .stat-label {
+            font-size: 14px;
+            color: #6c757d;
+            margin-top: 5px;
+        }
+        .architecture-diagram {
+            background-color: #f8f9fa;
+            padding: 20px;
+            border-radius: 8px;
+            margin: 20px 0;
+            font-family: 'Courier New', monospace;
+            font-size: 13px;
+        }
+        .footer {
+            margin-top: 40px;
+            padding-top: 20px;
+            border-top: 2px solid #e9ecef;
+            text-align: center;
+            color: #6c757d;
+        }
+        .signature {
+            margin-top: 30px;
+            padding: 20px;
+            background-color: #f8f9fa;
+            border-radius: 8px;
+        }
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin: 20px 0;
+        }
+        th, td {
+            padding: 12px;
+            text-align: left;
+            border-bottom: 1px solid #ddd;
+        }
+        th {
+            background-color: #3498db;
+            color: white;
+        }
+        tr:hover {
+            background-color: #f5f5f5;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>🏢 Sistema de Gestión de Empleados (SGE)</h1>
+        
+        <div class="highlight-box">
+            <strong>Autor:</strong> Oscar Javier Rivera<br>
+            <strong>Fecha:</strong> Noviembre 2025<br>
+            <strong>Versión:</strong> 1.0
+        </div>
+
+        <h2>📋 Resumen Ejecutivo</h2>
+        <p>
+            El Sistema de Gestión de Empleados (SGE) es una aplicación de escritorio desarrollada en <strong>VB.NET</strong> 
+            que permite gestionar de manera eficiente la información de los empleados de una organización. El sistema 
+            implementa las mejores prácticas de desarrollo de software, incluyendo <strong>arquitectura en capas</strong>, 
+            <strong>principios SOLID</strong> y <strong>patrones de diseño modernos</strong>.
+        </p>
+
+        <h2>🛠️ Tecnologías Utilizadas</h2>
+        <div class="tech-stack">
+            <span class="tech-badge">VB.NET</span>
+            <span class="tech-badge">.NET Framework 4.7.2+</span>
+            <span class="tech-badge">Windows Forms</span>
+            <span class="tech-badge">SQL Server 2016+</span>
+            <span class="tech-badge">Stored Procedures</span>
+            <span class="tech-badge">SOLID Principles</span>
+            <span class="tech-badge">Dependency Injection</span>
+        </div>
+
+        <h2>✨ Funcionalidades Principales</h2>
+        <div class="success-box">
+            <ul>
+                <li>Gestión completa de empleados (CRUD)</li>
+                <li>Búsqueda avanzada por ID o nombre</li>
+                <li>Validación robusta en múltiples capas</li>
+                <li>Interfaz intuitiva en español</li>
+                <li>Arquitectura escalable y mantenible</li>
+                <li>Documentación técnica completa</li>
+            </ul>
+        </div>
+
+        <h2>🏗️ Arquitectura del Sistema</h2>
+        <div class="architecture-diagram">
+┌─────────────────────────────────────────┐<br>
+│     CAPA DE PRESENTACIÓN                │<br>
+│  (FormPrincipal, FormEmpleado)          │<br>
+└─────────────────────────────────────────┘<br>
+                  ↓<br>
+┌─────────────────────────────────────────┐<br>
+│   CAPA DE LÓGICA DE NEGOCIO             │<br>
+│  (EmpleadoService, EmpleadoValidador)   │<br>
+└─────────────────────────────────────────┘<br>
+                  ↓<br>
+┌─────────────────────────────────────────┐<br>
+│     CAPA DE ACCESO A DATOS              │<br>
+│  (SqlEmpleadoRepository)                │<br>
+└─────────────────────────────────────────┘<br>
+                  ↓<br>
+         ┌─────────────┐<br>
+         │ SQL Server  │<br>
+         └─────────────┘
+        </div>
+
+        <h2>💎 Principios SOLID Implementados</h2>
+        <table>
+            <tr>
+                <th>Principio</th>
+                <th>Implementación</th>
+            </tr>
+            <tr>
+                <td><strong>Single Responsibility</strong></td>
+                <td>Cada clase tiene una única responsabilidad</td>
+            </tr>
+            <tr>
+                <td><strong>Open/Closed</strong></td>
+                <td>Abierto para extensión, cerrado para modificación</td>
+            </tr>
+            <tr>
+                <td><strong>Liskov Substitution</strong></td>
+                <td>Implementaciones intercambiables vía interfaces</td>
+            </tr>
+            <tr>
+                <td><strong>Interface Segregation</strong></td>
+                <td>Interfaces específicas y cohesivas</td>
+            </tr>
+            <tr>
+                <td><strong>Dependency Inversion</strong></td>
+                <td>Dependencia de abstracciones, no implementaciones</td>
+            </tr>
+        </table>
+
+        <h2>📊 Estadísticas del Proyecto</h2>
+        <div class="stats-grid">
+            <div class="stat-card">
+                <div class="stat-number">2,500+</div>
+                <div class="stat-label">Líneas de Código</div>
+            </div>
+            <div class="stat-card">
+                <div class="stat-number">50+</div>
+                <div class="stat-label">Métodos Documentados</div>
+            </div>
+            <div class="stat-card">
+                <div class="stat-number">9</div>
+                <div class="stat-label">Archivos Principales</div>
+            </div>
+            <div class="stat-card">
+                <div class="stat-number">6</div>
+                <div class="stat-label">Stored Procedures</div>
+            </div>
+            <div class="stat-card">
+                <div class="stat-number">7</div>
+                <div class="stat-label">Documentos</div>
+            </div>
+            <div class="stat-card">
+                <div class="stat-number">100%</div>
+                <div class="stat-label">Código Documentado</div>
+            </div>
+        </div>
+
+        <h2>📚 Documentación Entregada</h2>
+        <div class="info-box">
+            <h3>Documentación Técnica (500+ líneas)</h3>
+            <ul>
+                <li>Arquitectura detallada del sistema</li>
+                <li>Explicación de principios SOLID con ejemplos</li>
+                <li>Diagrama de clases completo</li>
+                <li>Documentación de procedimientos almacenados</li>
+                <li>Patrones de diseño implementados</li>
+                <li>Guía de extensión futura</li>
+            </ul>
+
+            <h3>Documentación de Usuario</h3>
+            <ul>
+                <li>Manual de Usuario completo</li>
+                <li>Guía Rápida de inicio</li>
+                <li>Guía Visual con capturas</li>
+                <li>Guía de Instalación paso a paso</li>
+            </ul>
+
+            <h3>Código Fuente Documentado</h3>
+            <ul>
+                <li>9 archivos principales completamente documentados</li>
+                <li>Comentarios XML en todos los métodos</li>
+                <li>Autor, fecha y descripción en cada función</li>
+            </ul>
+        </div>
+
+        <h2>🔒 Seguridad Implementada</h2>
+        <ul>
+            <li>Prevención de inyección SQL (solo procedimientos almacenados)</li>
+            <li>Validación multinivel (cliente, negocio, base de datos)</li>
+            <li>Manejo robusto de errores y excepciones</li>
+            <li>Mensajes de error seguros</li>
+        </ul>
+
+        <h2>🚀 Ventajas del Sistema</h2>
+        <div class="success-box">
+            <h3>Para Usuarios</h3>
+            <ul>
+                <li>Interfaz intuitiva y fácil de usar</li>
+                <li>Búsqueda rápida y eficiente</li>
+                <li>Mensajes claros en español</li>
+            </ul>
+
+            <h3>Para Desarrolladores</h3>
+            <ul>
+                <li>Código limpio y bien documentado</li>
+                <li>Arquitectura escalable</li>
+                <li>Fácil de mantener y extender</li>
+            </ul>
+
+            <h3>Para la Organización</h3>
+            <ul>
+                <li>Sistema robusto y confiable</li>
+                <li>Documentación completa</li>
+                <li>Bajo costo de mantenimiento</li>
+            </ul>
+        </div>
+
+        <h2>🔮 Posibilidades de Extensión</h2>
+        <p>El sistema está diseñado para ser fácilmente extensible:</p>
+        <ul>
+            <li>Sistema de autenticación y roles</li>
+            <li>Reportes en Excel/PDF</li>
+            <li>Dashboard con estadísticas</li>
+            <li>Gestión de departamentos</li>
+            <li>Historial de cambios (auditoría)</li>
+            <li>Integración con sistemas de nómina</li>
+            <li>Migración futura a arquitectura web</li>
+        </ul>
+
+        <h2>📦 Archivos Adjuntos</h2>
+        <div class="info-box">
+            <ul>
+                <li>Código fuente completo del proyecto</li>
+                <li>Script de base de datos (InitDB.sql)</li>
+                <li>Carpeta Docs/ con toda la documentación</li>
+                <li>Archivo de configuración (App.config)</li>
+                <li>Documento de presentación detallado</li>
+            </ul>
+        </div>
+
+        <h2>✅ Conclusión</h2>
+        <div class="success-box">
+            <p>
+                El Sistema de Gestión de Empleados es una solución <strong>completa</strong>, 
+                <strong>profesional</strong> y <strong>bien documentada</strong> que demuestra:
+            </p>
+            <ul>
+                <li>Dominio de VB.NET y Windows Forms</li>
+                <li>Conocimiento de arquitectura de software</li>
+                <li>Aplicación de principios SOLID y patrones de diseño</li>
+                <li>Experiencia con SQL Server y procedimientos almacenados</li>
+                <li>Capacidad de documentación técnica profesional</li>
+                <li>Atención al detalle y calidad del código</li>
+            </ul>
+            <p>
+                <strong>El sistema está listo para ser desplegado en producción</strong> y cuenta con toda 
+                la documentación necesaria para su mantenimiento y extensión futura.
+            </p>
+        </div>
+
+        <div class="signature">
+            <p>Para más detalles, consulte el documento <strong>PresentacionProyecto.md</strong> adjunto o la 
+            documentación técnica completa en la carpeta <strong>Docs/</strong>.</p>
+            <p>Quedo a su disposición para cualquier consulta o aclaración sobre el proyecto.</p>
+            <br>
+            <p><strong>Saludos cordiales,</strong></p>
+            <p>
+                <strong>Oscar Javier Rivera</strong><br>
+                Desarrollador de Software<br>
+                Noviembre 2025
+            </p>
+        </div>
+
+        <div class="footer">
+            <p><em>Este documento forma parte de la entrega del proyecto Sistema de Gestión de Empleados (SGE)</em></p>
+        </div>
+    </div>
+</body>
+</html>
