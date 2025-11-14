@@ -17,7 +17,7 @@ El Sistema de Gestión de Empleados (SGE) es una aplicación de escritorio desar
 - **Visual Studio 2025+**: IDE de desarrollo
 - **SQL Server Management Studio**: Gestión de base de datos
 
-## 🏗️ Arquitectura del Sistema
+##  Arquitectura del Sistema
 
 ### Arquitectura en Capas (3-Tier)
 
